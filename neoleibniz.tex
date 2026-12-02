@@ -1,1 +1,59 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{tikz-3dplot}
+\usetikzlibrary{arrows.meta}
+\usepackage{amsmath,amssymb}% Required for inserting images
 
+\title{\textbf{A formulation of neo-Leibnizian ontology}}
+\author{Iftekhar Moinuddin}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+In \textbf{Classical Mechanics}, for any particle of mass $m$ moving in three-dimensional Euclidean space, we assume that there exists a \textit{configuration space} $Q = \mathbb{R}^{3}$ for which there is a one-to-one correspondence between positions and points of $Q$, i.e., every possible position of the particle corresponds to a point $q = (x_1, x_2, x_3) \in Q$. For a system of $N$ distinguishable particles moving in three-dimensional Euclidean space, the configuration space is the $N$-fold Cartesian product, given by:
+\begin{equation}
+    Q = (\mathbb{R}^{3})^{N}
+    = \underbrace{
+        \mathbb{R}^{3} \times \cdots \times \mathbb{R}^{3}
+    }_{N\text{ factors}}
+    \cong \mathbb{R}^{3N}.
+    \label{eq:configuration-space-N}
+\end{equation}
+with points $q = (\mathbf{x}_1, \dots, \mathbf{x}_N)$, where $\mathbf{x}_i = (x_{i1}, x_{i2}, x_{i3}) \in \mathbb{R}^3$ is the position of the $i$-th particle.\\
+
+The definitions introduced above are not free from presuppositions. Before we define a configuration space, we have assumed that there exists an identifiable physical entity $\mathcal{P}$, which we model as a single point particle with some mass $m$ moving in
+three-dimensional Euclidean space. Consider instead two distinguishable
+particles $A$ and $B$, each with its own configuration space
+$Q_A = Q_B = \mathbb{R}^3$. A configuration of the composite system
+specifies the position of $A$ together with the position of $B$, so
+\begin{equation}
+  Q_{AB} = Q_A \times Q_B \cong \mathbb{R}^6 ,
+\end{equation}
+which is Eq.~\eqref{eq:configuration-space-N} with $N=2$ and points
+$q = (\mathbf{x}_A, \mathbf{x}_B)$. The same two particles, regarded as one
+system instead of two separate ones, thus have a six-dimensional
+configuration space. Writing $Q = \mathbb{R}^3$ or $Q \cong \mathbb{R}^{3N}$
+therefore presupposes what constitutes the system, which variables
+characterize its configurations, how many of them are independent, and
+what mathematical structure the space carries. The first presupposition is therefore a presupposition of physical individuation: before any configuration space can be defined, a physical system must be singled out as an identifiable entity, delimited from its environment and, in the many-particle case, composed of constituents that can be told apart.\\
+
+Let \(Q\) denote an abstract smooth manifold representing the possible configurations of a single unconstrained classical point particle moving in three-dimensional physical space. We introduce a global coordinate map $\chi:Q\rightarrow\mathbb R^3$ defined by:
+\[
+\chi(q)=\bigl(x^1(q),x^2(q),x^3(q)\bigr).
+\]
+
+Here, \(q\in Q\) represents a configuration of the system, while \(\chi(q)\) represents its corresponding Cartesian coordinates. Assuming that \(\chi\) is a global diffeomorphism, we can write $Q\cong\mathbb R^3$, where \(Q\) is mathematically equivalent to \(\mathbb R^3\) as a smooth manifold, but it need not be literally identical to it.\\
+
+The coordinate map $\chi$ introduced above is built from three real-valued functions:
+
+
+
+
+
+The choice of this configuration manifold and the physical interpretation of its coordinate functions presuppose that the system's configuration is completely characterized by three independent spatial variables. Consequently, the spatial characterization and dimensionality of the system are inputs to the classical formulation rather than structures derived from its subsequent dynamics.
+
+\end{document}
